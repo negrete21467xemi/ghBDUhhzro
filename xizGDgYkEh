@@ -1,0 +1,20 @@
+import random
+
+questions = ["What is the capital of France?",
+             "Who wrote the famous novel 'Pride and Prejudice'?",
+             "How many legs does a spider have?",
+             "What is the largest planet in our solar system?",
+             "Who painted the Mona Lisa?"]
+
+answers = ["Paris",
+           "Jane Austen",
+           "8",
+           "Jupiter",
+           "Leonardo da Vinci"]
+
+random_question = random.choice(questions)
+index = questions.index(random_question)
+correct_answer = answers[index]
+
+print(random_question)
+print("Answer: " + correct_answer)
